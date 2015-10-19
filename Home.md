@@ -4,7 +4,10 @@ Welcome to the princple-of-oop wiki!
 * Abstraction
 * Inheritance
 * Polymarphsim
-## In encapsulation the variable of aclass will be hidden form other classes, and can be accesses only through the methods of their current class, therefore it is also known as data hiding.
+
+## Encapsulation.
+
+ In encapsulation the variable of aclass will be hidden form other classes, and can be accesses only through the methods of their current class, therefore it is also known as data hiding.
 
 ## To achieve encapsulation in java as:
 * Declare the variables of a class as private.
